@@ -1,0 +1,35 @@
+# Upstream sources for the Kuaishou Kling Image 4.0 prompt collection.
+# mode: full = prompts included; link-only = link/context only; skip = disabled
+# parser: auto = universal structure detector
+
+- id: beatapi
+  repo: BeatAPI/awesome-kling-4-5-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: Kling 4.5 image+video gallery with ingredients
+
+- id: kling4hero
+  repo: satyaegaatmaja-creator/kling-4-0-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: 111-star Kling 4.0 image prompt recipes
+
+- id: bestimage
+  repo: bestimageai/awesome-kling-4-0-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: Kling 4.0 product/film image prompts
+
+- id: aivideoweb
+  repo: aivideoweb/awesome-kling-4-0-prompts
+  branch: main
+  license: MIT
+  mode: full
+  parser: auto
+  note: Kling 4.0 prompt collection

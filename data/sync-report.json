@@ -1,0 +1,26 @@
+{
+ "added": 3,
+ "total": 66,
+ "sources": {
+  "beatapi": {
+   "status": "ok",
+   "parsed": 53,
+   "mode": "full"
+  },
+  "kling4hero": {
+   "status": "ok",
+   "parsed": 0,
+   "mode": "full"
+  },
+  "bestimage": {
+   "status": "ok",
+   "parsed": 1,
+   "mode": "full"
+  },
+  "aivideoweb": {
+   "status": "ok",
+   "parsed": 12,
+   "mode": "full"
+  }
+ }
+}
