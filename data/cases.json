@@ -1,8 +1,8 @@
 {
  "name": "awesome-kling-image-prompts",
  "model": "Kuaishou Kling Image 4.0",
- "updated_at": "2026-12-21",
- "count": 66,
+ "updated_at": "2026-12-30",
+ "count": 67,
  "sources": [
   {
    "id": "beatapi",
@@ -43,7 +43,7 @@
  ],
  "source_counts": {
   "beatapi": {
-   "full": 53,
+   "full": 54,
    "link-only": 0
   },
   "aivideoweb": {
@@ -2683,6 +2683,35 @@
     "es": "El último humano Cortometraje de terror de ciencia ficción realista",
     "fr": "Le Dernier Humain Court métrage d'horreur SF réaliste"
    }
+  },
+  {
+   "id": "8e82d34046",
+   "added_at": "2026-12-30",
+   "keys": [
+    "t:414d81da8a418cea"
+   ],
+   "mode": "full",
+   "prompt": null,
+   "source": {
+    "id": "beatapi",
+    "repo": "BeatAPI/awesome-kling-4-5-prompts",
+    "url": "https://github.com/BeatAPI/awesome-kling-4-5-prompts/blob/main/package.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": null,
+    "url": null
+   },
+   "title": "awesome-kling-4-5-prompts",
+   "title_zh": null,
+   "original_url": null,
+   "image": null,
+   "video_url": null,
+   "model": "Kuaishou Kling Image 4.0",
+   "duration": null,
+   "ratio": null,
+   "category": "其他案例",
+   "also_in": []
   }
  ]
 }

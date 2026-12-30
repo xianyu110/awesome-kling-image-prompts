@@ -1,7 +1,7 @@
 # 自动同步案例库（Kuaishou Kling Image 4.0）
 
 > 本页由 GitHub Actions 从多个公开上游每日自动合并生成，按提示词去重并保留作者与来源署名。
-> 共 **66** 条案例，最后同步：**2026-12-21**。结构化数据见 `data/cases.json`。
+> 共 **67** 条案例，最后同步：**2026-12-30**。结构化数据见 `data/cases.json`。
 
 ## 案例目录
 
@@ -9,7 +9,7 @@
 
 - [角色参考与天气变化](https://x.com/tokyo_Valentine/status/2104810060811833710) — とすくん · 来源 `aivideoweb`
 
-### 其他案例（7）
+### 其他案例（8）
 
 - [夜间猫咪连续跟拍](https://x.com/umesh_ai/status/2104595267794460949) — Umesh · 来源 `aivideoweb`
 - [双人情绪对白](https://x.com/sebatheepan/status/2104653420112032191) — Pan · 来源 `aivideoweb`
@@ -18,6 +18,7 @@
 - [实景光源与阴影](https://x.com/sebatheepan/status/2104653412738666699) — Pan · 来源 `aivideoweb`
 - [印地语护肤对白](https://x.com/Aswin_Aji_Raj/status/2104867308514779222) — Aswin Aji Raj · 来源 `aivideoweb`
 - [包装文字测试](https://x.com/sebatheepan/status/2104653409227829496) — Pan · 来源 `aivideoweb`
+- [awesome-kling-4-5-prompts](https://github.com/BeatAPI/awesome-kling-4-5-prompts/blob/main/package.json) · 来源 `beatapi`
 
 ### 动漫 / 风格化（5）
 
@@ -96,6 +97,6 @@
 
 | 来源仓库 | 许可 | 完整 | 仅链接 |
 |---|---|---:|---:|
-| [beatapi](https://github.com/BeatAPI/awesome-kling-4-5-prompts) | MIT | 53 | 0 |
+| [beatapi](https://github.com/BeatAPI/awesome-kling-4-5-prompts) | MIT | 54 | 0 |
 | [aivideoweb](https://github.com/aivideoweb/awesome-kling-4-0-prompts) | MIT | 12 | 0 |
 | [bestimage](https://github.com/bestimageai/awesome-kling-4-0-prompts) | MIT | 1 | 0 |
