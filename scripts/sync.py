@@ -465,10 +465,22 @@ def update_readme(db):
         preview.extend(block)
         if shown>=MAX_TOTAL:
             preview.append("> 以上为图文速览（每类最多 %d 条，共 %d 条）。完整 **%d** 条见 [SYNCED_CASES.md](SYNCED_CASES.md)。"%(PER_CAT,shown,len(cases))); preview.append(""); break
-    lines=[SEC_START,"## 自动同步案例库（%s）"%model,"",
-      "> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。图片为原帖/官方外链，提示词点开即可复制。","",
+    img_count=sum(1 for c in cases if cimg(c))
+    if img_count==0:
+        sync_note="> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。**当前案例均无预览图**，内容以 45 秒视频分镜脚本为主，不硬凑配图；提示词点开即可复制。"
+        gallery_title="### 📝 分镜写法速览（无预览图）"
+        more_note="> 以上为分镜提示词速览（无预览图，每类最多 %d 条，共 %d 条）。完整 **%d** 条见 [SYNCED_CASES.md](SYNCED_CASES.md)。"
+    else:
+        sync_note="> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。图片为原帖/官方外链，提示词点开即可复制。"
+        gallery_title="### 🖼️ 图文案例速览（打开即看）"
+        more_note="> 以上为图文速览（每类最多 %d 条，共 %d 条）。完整 **%d** 条见 [SYNCED_CASES.md](SYNCED_CASES.md)。"
+    if img_count==0:
+        preview=[p.replace("> 以上为图文速览（每类最多 %d 条，共 %d 条）。完整 **%d** 条见 [SYNCED_CASES.md](SYNCED_CASES.md)。"%(PER_CAT,shown,len(cases)),
+                           more_note%(PER_CAT,shown,len(cases))) for p in preview]
+    lines=[SEC_START,"## 自动同步分镜写法库（%s）"%model,"",
+      sync_note,"",
       "**当前合计 %d 条案例**（%s 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。"%(db["count"],db["updated_at"]),"",
-      "### 🖼️ 图文案例速览（打开即看）",""]+preview+[
+      gallery_title,""]+preview+[
       "同步逻辑见 `scripts/sync.py`，上游清单见 `sources.yml`，可在 Actions 页面手动触发。",SEC_END]
     section="\n".join(lines)
     md=open(README,encoding="utf-8").read() if os.path.exists(README) else "# Collection\n"
