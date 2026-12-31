@@ -1,6 +1,6 @@
 # Awesome Kling Image Prompts
 
-> Kling Image 4.0 prompts: posters, portraits, product, illustration. Auto-synced daily. Try prompts online: https://norcanvas.com/prompts
+> Storyboard-writing prompt library (分镜写法库): 67 Kling 4.5 / 45-second video storyboard prompts, no preview images, auto-synced daily. Try prompts online: https://norcanvas.com/prompts
 
 ## Key facts
 
@@ -10,6 +10,6 @@
 
 ## Data
 
-- README.md: curated cases and links
+- README.md: curated storyboard prompts and links (no preview images)
 - SYNCED_CASES.md: auto-generated case index
 - data/cases.json: structured case database
