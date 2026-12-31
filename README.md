@@ -14,17 +14,17 @@
 - 🌐 **在线试用全部提示词**：[Nor Canvas 提示词库](https://norcanvas.com/prompts)
 <!-- SEO:RELATED:END -->
 
-> 非官方精选合集：收录 **Kuaishou Kling Image 4.0** 的提示词、可复现案例与开源索引。
-> 提示词与示例图均整理自公开上游仓库，版权归原作者 / 相应仓库所有，仅作学习索引。
+> **定位说明：分镜写法库（非生图效果图画廊）** —— 本仓收录 67 条以 **45 秒视频分镜**为主的英文提示词/脚本（含时间轴、机位、运镜、音效），与仓名「Kling Image」并不完全一致，请按分镜写法参考库来使用。
+> **如实说明：当前 67 条案例全部没有预览图**，上游提供的是分镜脚本文本，本仓不硬凑配图；提示词整理自公开上游仓库，版权归原作者 / 相应仓库所有，仅作学习索引。
 
 <!-- SYNC:START -->
-## 自动同步案例库（Kuaishou Kling Image 4.0）
+## 自动同步分镜写法库（Kuaishou Kling Image 4.0）
 
-> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。图片为原帖/官方外链，提示词点开即可复制。
+> 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。**当前案例均无预览图**，内容以 45 秒视频分镜脚本为主，不硬凑配图；提示词点开即可复制。
 
 **当前合计 67 条案例**（2026-12-30 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
 
-### 🖼️ 图文案例速览（打开即看）
+### 📝 分镜写法速览（无预览图）
 
 ### 电影 / 剧情（43）
 
@@ -646,7 +646,7 @@ What happens in the video:
 
 ## 在线试用
 
-本仓库的 Kuaishou Kling Image 4.0 提示词可在 [Nor Canvas 提示词库](https://norcanvas.com/prompts) 按模型浏览，或[直接打开创作工作台](https://norcanvas.com/?utm_source=github&utm_medium=awesome-kling-image-prompts)。
+本仓库的 45 秒视频分镜提示词可在 [Nor Canvas 提示词库](https://norcanvas.com/prompts) 按模型浏览，或[直接打开创作工作台](https://norcanvas.com/?utm_source=github&utm_medium=awesome-kling-image-prompts)。
 
 ## 数据来源
 
@@ -660,5 +660,5 @@ What happens in the video:
 ## 免责声明
 
 - 本仓库为**非官方**学习索引，与模型厂商无隶属关系。
-- 提示词、示例图与视频版权归原作者 / 上游仓库；镜像仅供教育索引，请勿商用盗用。
+- 提示词与分镜脚本版权归原作者 / 上游仓库；镜像仅供教育索引，请勿商用盗用。
 - 第三方渠道、价格与可用性随时变化，请自行核实，勿轻信「官方」字样。
